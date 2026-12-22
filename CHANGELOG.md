@@ -1,3 +1,12 @@
+## [1.110] - 22 december 2026
+
+- Added a weather tab to the bottom navigation showing marine and weather forecast data together for your current location or for a city you choose.
+- You can search for a city by name and edit its coordinates.
+- The daily summary also shows how suitable conditions are for swimming, fishing, and boating.
+- Cities you select are saved so you can pick them again quickly.
+- Tapping a saved city loads its saved weather data right away; weather that has not been saved yet is fetched normally.
+- Weather data is saved on your device, so previously loaded forecasts appear right away and remain available without a connection.
+
 ## [1.105] - 25 november 2026
 
 - Requesting a new business now asks you to choose the business type from the available business categories.
