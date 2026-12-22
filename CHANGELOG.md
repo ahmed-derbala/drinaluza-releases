@@ -3,6 +3,7 @@
 - Added a weather tab to the bottom navigation showing marine and weather forecast data together for your current location or for a city you choose.
 - You can search for a city by name and edit its coordinates.
 - The daily summary also shows how suitable conditions are for swimming, fishing, and boating.
+- Each hourly forecast now shows all available weather details, including snowfall, showers, cloud layers, visibility, soil conditions, wave periods and sea level height.
 - Cities you select are saved so you can pick them again quickly.
 - Tapping a saved city loads its saved weather data right away; weather that has not been saved yet is fetched normally.
 - Weather data is saved on your device, so previously loaded forecasts appear right away and remain available without a connection.
