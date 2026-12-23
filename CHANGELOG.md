@@ -1,3 +1,8 @@
+## [1.112] - 23 december 2026
+
+- Added a map tab to the bottom navigation with a marine nautical chart by default and a satellite imagery option.
+- The map controls on the right side can zoom in, zoom out, find your current location, and switch the map style, and they can be hidden or shown.
+
 ## [1.110] - 22 december 2026
 
 - Added a weather tab to the bottom navigation showing marine and weather forecast data together for your current location or for a city you choose.
