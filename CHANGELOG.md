@@ -1,6 +1,6 @@
 ## [1.112] - 23 december 2026
 
-- Added a map tab to the bottom navigation with a marine nautical chart by default and a satellite imagery option.
+- Added a map tab to the bottom navigation with a marine nautical chart by default and an Esri satellite hybrid option with roads and place labels.
 - The map controls on the right side can zoom in, zoom out, find your current location, and switch the map style, and they can be hidden or shown.
 
 ## [1.110] - 22 december 2026
