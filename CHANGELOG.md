@@ -1,3 +1,29 @@
+## [1.118] - 30 december 2026
+
+- Purchase, sale and cart cards now share the same layout and size, with the order number, status, creation date and update date shown as badges on purchase and sale cards.
+- Purchase cards now show the business details, contact buttons and directions at the top, and tapping the business opens its page.
+- Sale cards now show the customer details with all visible contact buttons and directions.
+- Cart cards now match purchase cards and show the business details at the top.
+- Cart cards now have a Cancel button that clears that business's items from the cart.
+- Product cards no longer show business contact buttons, and the share button now sits above the directions button.
+- The business card on the product page no longer shows contact buttons, and the share button now sits above the directions button.
+- The website field in contact forms now shows a fixed https:// prefix, so you only need to enter the site address.
+- Confirm and visibility buttons in the checkout confirmation window are disabled until at least one contact field is filled.
+- Buttons across the app now keep the same style and icon wherever they appear.
+
+## [1.117] - 29 december 2026
+
+- The businesses page moved from the bottom bar to the menu, and the bottom bar now shows five tabs.
+- The businesses screen now hides the bottom bar.
+- A business page now shows a media preview card at the top instead of the business card.
+- Page headers keep their full width on wide screens.
+
+## [1.116] - 24 december 2026
+
+- The web version now loads pages only when you open them, making the site load faster.
+- The Android app package is now smaller to download and install.
+- The satellite map style is now called Satellite Hybrid and mentions that it includes roads and place names.
+
 ## [1.112] - 23 december 2026
 
 - Added a map tab to the bottom navigation with a marine nautical chart by default and an Esri satellite hybrid option with roads and place labels.
