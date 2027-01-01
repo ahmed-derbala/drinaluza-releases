@@ -10,6 +10,8 @@
 - The website field in contact forms now shows a fixed https:// prefix, so you only need to enter the site address.
 - Confirm and visibility buttons in the checkout confirmation window are disabled until at least one contact field is filled.
 - Buttons across the app now keep the same style and icon wherever they appear.
+- Cart cards now let you choose a delivery date and time, or keep it as soon as possible.
+- Purchase and sale cards now show the scheduled delivery date and time when one is set.
 
 ## [1.117] - 29 december 2026
 
